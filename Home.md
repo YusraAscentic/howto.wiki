@@ -15,8 +15,5 @@ REFERENCES
 REFERENCE | URL
 ------------ | -------------
 Stakeholder requirements statements | N/A
-Wireframe Walkthrough | Booking wizard: https://projects.invisionapp.com/share/V2O4WI4UZNM#/320782820_Step_1-0_-_Information
-Guest user– View existing booking: https://projects.invisionapp.com/share/NKO4WKP9EAD#/screens/320790923
-
-Logged in user- view existing booking:
+Wireframe Walkthrough | * Booking wizard: https://projects.invisionapp.com/share/V2O4WI4UZNM#/320782820_Step_1-0_-_Information * Guest user– View existing booking: https://projects.invisionapp.com/share/NKO4WKP9EAD#/screens/320790923 * Logged in user- view existing booking:
 https://projects.invisionapp.com/share/NKO4WKP9EAD#/screens/321849667
